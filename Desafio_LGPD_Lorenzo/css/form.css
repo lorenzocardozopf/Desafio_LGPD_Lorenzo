@@ -1,0 +1,146 @@
+.fordform {
+    display: block;
+    width: 300px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    height: 26px;
+    margin: 8px;
+    font-size: 13px;
+    padding: 5px;
+}
+
+select.fordform {
+    width: 310px;
+    height: 36px;
+    color: #807d7d;
+}
+
+input:focus-visible {
+    outline: none;
+}
+
+select:focus-visible {
+    outline: none;
+}
+
+main div {
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+}
+
+#main-contato {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.forms {
+    display: block;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.forms form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 400px;
+    margin-top: 20px;
+
+}
+
+h2 {
+    text-align: left;
+    font-weight: 800;
+}
+
+
+button {
+    width: 200px;
+    height: 40px;
+    margin-right: 75px;
+    align-self: flex-end;
+}
+
+
+#submit-btn {
+    background-color: #555; /* cinza escuro desativado */
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    cursor: not-allowed;
+    transition: all 0.4s ease; /* transição suave */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    opacity: 0.7;
+}
+
+/* Quando estiver ativo e colorido */
+#submit-btn.active {
+    background-color: #3d6df3; /* azul mais suave */
+    cursor: pointer;
+    opacity: 1;
+    box-shadow: 0 4px 10px rgba(19, 81, 216, 0.4);
+}
+
+/* Efeito ao passar o mouse */
+#submit-btn.active:hover {
+    background-color: #2554e3; /* tom um pouco mais escuro no hover */
+    transform: scale(1.03);
+    box-shadow: 0 6px 14px rgba(19, 81, 216, 0.5);
+}
+
+
+.titulo {
+    margin-left: 8px;
+}
+
+#lgpd {
+    margin: 0 0 0 10px;
+    padding: 0;
+    flex-direction: column;
+
+}
+
+#lgpd-text {
+    font-size: 11px;
+    color: #555;
+    line-height: 1.5;
+}
+
+#lgpd-text p {
+    width: 80%;
+}
+
+#lgpd-text a {
+    color: #1351d8;
+    text-decoration: none;
+}
+
+#lgpd-text a:hover {
+    text-decoration: underline;
+}
+
+.lgpd-checkboxes {
+    display: block;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+
+}
+
+.checkbox-card-lgpd {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-card-lgpd p {
+    margin: 10px 0;
+    font-size: 12px;
+    color: #000000;
+}
